@@ -5,7 +5,7 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FF6B6B?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/)
 [![LangChain](https://img.shields.io/badge/LangChain-00FF00?style=for-the-badge&logo=langchain&logoColor=black)](https://langchain.com/)
 
-> Transform your research workflow with AI-powered insights from thousands of up-to-date research papers. Built by a scientist to scientists.
+> Transform your research workflow with AI-powered insights from thousands of up-to-date research papers. Built by a scientist for scientists.
 
 ## 🧠 Features
 
