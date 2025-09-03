@@ -76,7 +76,7 @@ streamlit run rebuddy.py
 
 ### **Google Colab**
 Check the Google Colab folder. Copy all its contents to the Google Colab platform. You can use the T4-GPU for free.
-Open the jupyter notebook and execute it cell-by-cell. A Ngrok and Hugginface tokens are necessary to run via GC.
+Open the jupyter notebook and execute it cell-by-cell. A Ngrok and Huggingface tokens are necessary to run via GC.
 The tokens will be requested when executing the notebook cells and will be deleted at the end of GC runtime.
 
 ### **Performance Settings**
